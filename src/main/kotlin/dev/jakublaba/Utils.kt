@@ -24,7 +24,7 @@ private val inputDir = Path.of("src/main/resources/aoc_input")
  * Probably overengineered but fuck it.
  *
  * Helper utility to obtain Advent of Code input programmatically rather than via manual download.
- * Requires .env with your session cookie to authenticate.
+ * Requires `.env` with your session cookie to authenticate.
  *
  * The results are cached to project's resources, so subsequent calls don't make extra HTTP calls.
  *

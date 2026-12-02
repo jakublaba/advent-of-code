@@ -1,4 +1,6 @@
-package dev.jakublaba
+package dev.jakublaba.aoc2026
+
+import dev.jakublaba.getInput
 
 fun main() {
     // input
