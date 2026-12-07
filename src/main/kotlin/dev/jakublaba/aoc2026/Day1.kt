@@ -19,7 +19,6 @@ fun main() {
         .sortedByDescending { it.value }
         .map { it.key }
 
-
     val res1 = idsDescending
         .take(3)
         .reduce(Int::times)
